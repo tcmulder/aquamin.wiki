@@ -1,1 +1,1 @@
-Welcome to the aquamin wiki!
+Looking for documentation? Visit the [aquamin docs](https://tcmulder.github.io/aquamin/).
